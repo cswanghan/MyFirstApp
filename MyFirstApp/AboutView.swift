@@ -20,7 +20,6 @@ struct AboutView: View {
     // Creator info
     private let creatorName = "HanWang"
     private let creatorEmail = "hanwang@example.com"
-    private let appDescription = "汇集多种经典小游戏的合集，包括休闲益智、棋牌桌游、动作射击等多种类型。"
 
     var body: some View {
         NavigationView {
@@ -38,7 +37,7 @@ struct AboutView: View {
                         .padding(.bottom, 8)
 
                     // App name
-                    Text("小游戏合集")
+                    Text(L("app.name"))
                         .font(.system(size: 28, weight: .bold))
                         .foregroundColor(ThemeManager.shared.primaryText)
 
@@ -52,7 +51,7 @@ struct AboutView: View {
                         .padding(.horizontal, 40)
 
                     // Description
-                    Text(appDescription)
+                    Text(L("about.description"))
                         .font(.system(size: 15))
                         .foregroundColor(ThemeManager.shared.secondaryText)
                         .multilineTextAlignment(.center)
@@ -63,7 +62,7 @@ struct AboutView: View {
 
                     // Creator info
                     VStack(spacing: 8) {
-                        Text("制作者")
+                        Text(L("about.creator"))
                             .font(.system(size: 13))
                             .foregroundColor(.secondary)
 
@@ -83,7 +82,7 @@ struct AboutView: View {
                     }) {
                         HStack(spacing: 8) {
                             Image(systemName: "envelope.fill")
-                            Text("发送反馈")
+                            Text(L("about.feedback"))
                         }
                         .font(.system(size: 17, weight: .semibold))
                         .foregroundColor(.white)
@@ -98,11 +97,11 @@ struct AboutView: View {
                 }
                 .padding(.top, 40)
             }
-            .navigationTitle("关于")
+            .navigationTitle(L("about.title"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .navigationBarLeading) {
-                    Button("返回") {
+                    Button(L("about.back")) {
                         dismiss()
                     }
                 }

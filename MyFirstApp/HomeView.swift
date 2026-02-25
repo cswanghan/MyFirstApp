@@ -540,7 +540,7 @@ struct HomeView: View {
             }) {
                 HStack {
                     Image(systemName: "info.circle.fill")
-                    Text("关于")
+                    Text(L("home.about"))
                 }
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundColor(ThemeManager.shared.secondaryText)
@@ -556,7 +556,7 @@ struct HomeView: View {
             }) {
                 HStack {
                     Image(systemName: "gearshape.fill")
-                    Text("设置")
+                    Text(L("home.settings"))
                 }
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundColor(ThemeManager.shared.secondaryText)

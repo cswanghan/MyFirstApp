@@ -1,0 +1,84 @@
+/*
+  Arabic - Localizable.strings
+*/
+
+// App
+"app.name" = "مجموعة الألعاب المصغرة";
+"app.tagline" = "الألعاب الكلاسيكية في مكان واحد";
+
+// Home
+"home.title" = "مجموعة الألعاب المصغرة";
+"home.settings" = "الإعدادات";
+"home.about" = "حول";
+
+// Settings
+"settings.title" = "الإعدادات";
+"settings.sound" = "المؤثرات الصوتية";
+"settings.vibration" = "الاهتزاز";
+"settings.reset" = "مسح أفضل نتيجة";
+"settings.reset.confirm" = "هل أنت متأكد من مسح أفضل نتيجة؟ لا يمكن التراجع عن هذا الإجراء.";
+"settings.reset.message" = "مسح أفضل نتيجة";
+"settings.cancel" = "إلغاء";
+"settings.clear" = "مسح";
+
+// About
+"about.title" = "حول";
+"about.version" = "الإصدار";
+"about.creator" = "المطور";
+"about.description" = "مجموعة من الألعاب المصغرة الكلاسيكية تشمل الألغاز وألعاب الطاولة وال动作 والم射击 والمزيد.";
+"about.feedback" = "إرسال ملاحظات";
+"about.back" = "رجوع";
+
+// Language
+"language.title" = "اللغة";
+"language.select" = "اختر اللغة";
+
+// Common
+"common.start" = "ابدأ";
+"common.restart" = "العب مجدداً";
+"common.back" = "رجوع";
+"common.pause" = "إيقاف مؤقت";
+"common.resume" = "استئناف";
+"common.quit" = "خروج";
+"common.score" = "النتيجة";
+"common.level" = "المستوى";
+"common.time" = "الوقت";
+"common.win" = "فزت!";
+"common.lose" = "انتهت اللعبة";
+"common.tie" = "تعادل";
+"common.newGame" = "لعبة جديدة";
+"common.hint" = "تلميح";
+"common.check" = "تحقق";
+
+// Game specific
+"game.2048.title" = "2048";
+"game.sudoku.title" = "سودوكو";
+"game.sudoku.easy" = "سهل";
+"game.sudoku.medium" = "متوسط";
+"game.sudoku.hard" = "صعب";
+"game.snake.title" = "الأفعى";
+"game.tetris.title" = "تترس";
+"game.minesweeper.title" = "مزيل الألغام";
+"game.chess.title" = "الشطرنج";
+"game.chess.black" = "أسود";
+"game.chess.white" = "أبيض";
+"game.chineseChess.title" = "الشطرنج الصيني";
+"game.go.title" = "جو";
+"game.gomoku.title" = "جوموكو";
+"game.checkers.title" = "الداما";
+"game.solitaire.title" = "الفردي";
+"game.freecell.title" = "فريسل";
+"game.memory.title" = "الذاكرة";
+"game.puzzle.title" = "لغز";
+"game.maze.title" = "المتاهة";
+"game.racing.title" = "السباق";
+"game.shooter.title" = "الرماية";
+"game.towerDefense.title" = "دفاع الأبراج";
+"game.plantsVsZombies.title" = "النباتات ضد الزومبي";
+"game.carrotDefense.title" = "دفاع الجزر";
+"game.runner.title" = "الجري";
+"game.fruitNinja.title" = "فruit نينجا";
+"game.werewolf.title" = "المستذئب";
+"game.werewolf.villagers" = "القرية";
+"game.werewolf.werewolves" = "الذئاب";
+"game.werewolf.vote" = "تصويت";

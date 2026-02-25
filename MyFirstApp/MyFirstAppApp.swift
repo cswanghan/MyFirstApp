@@ -2,16 +2,19 @@
 //  MyFirstAppApp.swift
 //  MyFirstApp
 //
-//  Created by Han Wang on 2026/2/24.
+//  Main app entry point
 //
 
 import SwiftUI
 
 @main
 struct MyFirstAppApp: App {
+    @StateObject private var localization = LocalizationManager.shared
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
+                .environment(\.locale, localization.locale)
         }
     }
 }

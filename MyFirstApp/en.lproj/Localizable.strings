@@ -1,0 +1,221 @@
+/*
+  English - Localizable.strings
+  Default language
+*/
+
+// App
+"app.name" = "Mini Games Collection";
+"app.tagline" = "Classic games in one place";
+
+// Home
+"home.title" = "Mini Games Collection";
+"home.settings" = "Settings";
+"home.about" = "About";
+
+// Settings
+"settings.title" = "Settings";
+"settings.sound" = "Sound Effects";
+"settings.vibration" = "Vibration Feedback";
+"settings.reset" = "Clear Best Score";
+"settings.reset.confirm" = "Are you sure you want to clear your best scores? This cannot be undone.";
+"settings.reset.message" = "Clear Best Score";
+"settings.cancel" = "Cancel";
+"settings.clear" = "Clear";
+
+// About
+"about.title" = "About";
+"about.version" = "Version";
+"about.creator" = "Creator";
+"about.description" = "A collection of classic mini games including puzzle, board, action, shooting and more.";
+"about.feedback" = "Send Feedback";
+"about.back" = "Back";
+
+// Language
+"language.title" = "Language";
+"language.select" = "Select Language";
+
+// Common
+"common.start" = "Start Game";
+"common.restart" = "Play Again";
+"common.back" = "Back";
+"common.pause" = "Pause";
+"common.resume" = "Resume";
+"common.quit" = "Quit";
+"common.score" = "Score";
+"common.level" = "Level";
+"common.time" = "Time";
+"common.win" = "You Win!";
+"common.lose" = "Game Over";
+"common.tie" = "Draw";
+"common.newGame" = "New Game";
+"common.hint" = "Hint";
+"common.check" = "Check";
+
+// Game specific
+"game.2048.title" = "2048";
+"game.2048.win" = "You reached 2048!";
+"game.2048.lose" = "No more moves!";
+
+"game.sudoku.title" = "Sudoku";
+"game.sudoku.easy" = "Easy";
+"game.sudoku.medium" = "Medium";
+"game.sudoku.hard" = "Hard";
+"game.sudoku.errors" = "Errors";
+"game.sudoku.hints" = "Hints";
+"game.sudoku.congratulations" = "Congratulations!";
+
+"game.snake.title" = "Snake";
+"game.snake.length" = "Length";
+
+"game.tetris.title" = "Tetris";
+"game.tetris.lines" = "Lines";
+
+"game.minesweeper.title" = "Minesweeper";
+"game.minesweeper.mine" = "Mine";
+"game.minesweeper.flag" = "Flag";
+
+"game.chess.title" = "Chess";
+"game.chess.black" = "Black";
+"game.chess.white" = "White";
+"game.chess.check" = "Check!";
+"game.chess.checkmate" = "Checkmate!";
+
+"game.chineseChess.title" = "Chinese Chess";
+"game.chineseChess.red" = "Red";
+"game.chineseChess.black" = "Black";
+
+"game.go.title" = "Go";
+"game.go.black" = "Black";
+"game.go.white" = "White";
+"game.go.territory" = "Territory";
+
+"game.gomoku.title" = "Gomoku";
+"game.gomoku.black" = "Black";
+"game.gomoku.white" = "White";
+
+"game.checkers.title" = "Checkers";
+
+"game.solitaire.title" = "Solitaire";
+
+"game.freecell.title" = "FreeCell";
+
+"game.memory.title" = "Memory";
+"game.memory.moves" = "Moves";
+"game.memory.pairs" = "Pairs";
+
+"game.puzzle.title" = "Puzzle";
+"game.puzzle.slides" = "Slides";
+
+"game.maze.title" = "Maze";
+
+"game.racing.title" = "Racing";
+"game.racing.speed" = "Speed";
+
+"game.shooter.title" = "Shooter";
+
+"game.towerDefense.title" = "Tower Defense";
+"game.towerDefense.wave" = "Wave";
+"game.towerDefense.gold" = "Gold";
+"game.towerDefense.lives" = "Lives";
+"game.towerDefense.selectTower" = "Select Tower";
+
+"game.plantsVsZombies.title" = "Plants vs Zombies";
+"game.plantsVsZombies.sun" = "Sun";
+
+"game.carrotDefense.title" = "Carrot Defense";
+"game.carrotDefense.carrot" = "Carrot";
+
+"game.runner.title" = "Runner";
+"game.runner.distance" = "Distance";
+"game.runner.jump" = "Jump";
+
+"game.fruitNinja.title" = "Fruit Ninja";
+"game.fruitNinja.combo" = "Combo";
+
+"game.werewolf.title" = "Werewolf";
+"game.werewolf.villagers" = "Villagers";
+"game.werewolf.werewolves" = "Werewolves";
+"game.werewolf.vote" = "Vote";
+"game.werewolf.night" = "Night";
+"game.werewolf.day" = "Day";
+
+"game.sudoku.classic" = "Classic";
+"game.sudoku.master" = "Master";
+"game.sudoku.challenge" = "Challenge";
+
+"game.2048.classic" = "Classic";
+"game.2048.challenge" = "Challenge";
+
+"game.match3.title" = "Match 3";
+
+"game.pinball.title" = "Pinball";
+"game.pinball.expert" = "Expert";
+
+"game.tankBattle.title" = "Tank Battle";
+
+"game.airplaneBattle.title" = "Airplane Battle";
+
+"game.snakeBattle.title" = "Snake Battle";
+
+"game.tetrisBattle.title" = "Tetris Battle";
+
+"game.mario.title" = "Mario";
+
+"game.parkour.title" = "Parkour";
+
+"game.ski.title" = "Ski";
+"game.ski.gates" = "Gates";
+
+"game.zuma.title" = "Zuma";
+
+"game.bubbleShooter.title" = "Bubble Shooter";
+
+"game.submarine.title" = "Submarine";
+
+"game.starTrek.title" = "Star Trek";
+
+"game.thunderShooter.title" = "Thunder Shooter";
+
+"game.iceFire.title" = "Ice & Fire";
+
+"game.fighting.title" = "Fighting";
+
+"game.kungfu.title" = "Kungfu";
+
+"game.maze.game.title" = "Maze";
+
+"game.sokoban.title" = "Sokoban";
+
+"game.klotski.title" = "Klotski";
+
+"game.popStar.title" = "Pop Star";
+
+"game.jewel.title" = "Jewel";
+
+"game.diamond.title" = "Diamond";
+
+"game.farm.title" = "Farm";
+
+"game.hotel.title" = "Hotel";
+
+"game.restaurant.title" = "Restaurant";
+
+"game.city.title" = "City Building";
+
+"game.connect.title" = "Connect";
+
+"game.pairMatching.title" = "Pair Matching";
+
+"game.catching.title" = "Catching";
+
+"game.blockElimination.title" = "Block Elimination";
+
+"game.numberPuzzle.title" = "Number Puzzle";
+
+"game.breakout.title" = "Breakout";
+
+"game.shooting.title" = "Shooting";
+
+"game.trippleKingdom.title" = "Three Kingdoms";
+
+"game.go.game.title" = "Go";

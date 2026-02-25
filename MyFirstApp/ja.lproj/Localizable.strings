@@ -1,0 +1,189 @@
+/*
+  Japanese - Localizable.strings
+*/
+
+// App
+"app.name" = "ミニゲームコレクション";
+"app.tagline" = "经典ゲームが一堂に";
+
+// Home
+"home.title" = "ミニゲームコレクション";
+"home.settings" = "設定";
+"home.about" = "情報";
+
+// Settings
+"settings.title" = "設定";
+"settings.sound" = "効果音";
+"settings.vibration" = "バイブレーション";
+"settings.reset" = "ハイスコアをクリア";
+"settings.reset.confirm" = "ハイスコアをクリアしてもよろしいですか？この操作は元に戻せません。";
+"settings.reset.message" = "ハイスコアをクリア";
+"settings.cancel" = "キャンセル";
+"settings.clear" = "クリア";
+
+// About
+"about.title" = "情報";
+"about.version" = "バージョン";
+"about.creator" = "制作者";
+"about.description" = "パズル、ボードゲーム、アクション、シューティングなど 다양한 классическихミニゲームのコレクション。";
+"about.feedback" = "フィードバックを送信";
+"about.back" = "戻る";
+
+// Language
+"language.title" = "言語";
+"language.select" = "言語を選択";
+
+// Common
+"common.start" = "ゲームスタート";
+"common.restart" = "もう一度";
+"common.back" = "戻る";
+"common.pause" = "一時停止";
+"common.resume" = "再開";
+"common.quit" = "終了";
+"common.score" = "スコア";
+"common.level" = "レベル";
+"common.time" = "時間";
+"common.win" = "勝利！";
+"common.lose" = "ゲームオーバー";
+"common.tie" = "引き分け";
+"common.newGame" = "新しいゲーム";
+"common.hint" = "ヒント";
+"common.check" = "確認";
+
+// Game specific
+"game.2048.title" = "2048";
+"game.2048.win" = "2048到达！";
+"game.2048.lose" = "動けない！";
+
+"game.sudoku.title" = "数独";
+"game.sudoku.easy" = "簡単";
+"game.sudoku.medium" = "普通";
+"game.sudoku.hard" = "難しい";
+"game.sudoku.errors" = "エラー";
+"game.sudoku.hints" = "ヒント";
+"game.sudoku.congratulations" = "おめでとうございます！";
+
+"game.snake.title" = "スネーク";
+"game.snake.length" = "長さ";
+
+"game.tetris.title" = "テトリス";
+"game.tetris.lines" = "ライン";
+
+"game.minesweeper.title" = "マインスイーパー";
+"game.minesweeper.mine" = "地雷";
+"game.minesweeper.flag" = "旗";
+
+"game.chess.title" = "Chess";
+"game.chess.black" = "黒";
+"game.chess.white" = "白";
+"game.chess.check" = "チェック！";
+"game.chess.checkmate" = "チェックメイト！";
+
+"game.chineseChess.title" = "将棋";
+"game.chineseChess.red" = "紅";
+"game.chineseChess.black" = "黒";
+
+"game.go.title" = "囲碁";
+"game.go.black" = "黒石";
+"game.go.white" = "白石";
+"game.go.territory" = "地";
+
+"game.gomoku.title" = "五目並べ";
+"game.gomoku.black" = "黒";
+"game.gomoku.white" = "白";
+
+"game.checkers.title" = "Checker";
+
+"game.solitaire.title" = "ソリティア";
+"game.freecell.title" = "フリーセル";
+
+"game.memory.title" = "記憶力ゲーム";
+"game.memory.moves" = "手数";
+"game.memory.pairs" = "ペア";
+
+"game.puzzle.title" = "パズル";
+"game.puzzle.slides" = "スライド";
+
+"game.maze.title" = "迷路";
+
+"game.racing.title" = "レーシング";
+"game.racing.speed" = "速度";
+
+"game.shooter.title" = "シューティング";
+
+"game.towerDefense.title" = "タワーディフェンス";
+"game.towerDefense.wave" = "ウェーブ";
+"game.towerDefense.gold" = "ゴールド";
+"game.towerDefense.lives" = "ライフ";
+"game.towerDefense.selectTower" = "タワー選択";
+
+"game.plantsVsZombies.title" = "植物vsゾンビ";
+"game.plantsVsZombies.sun" = "日光";
+
+"game.carrotDefense.title" = "カロDefense";
+"game.carrotDefense.carrot" = "人参";
+
+"game.runner.title" = "ランナー";
+"game.runner.distance" = "距離";
+"game.runner.jump" = "ジャンプ";
+
+"game.fruitNinja.title" = "Fruit Ninja";
+"game.fruitNinja.combo" = "コンボ";
+
+"game.werewolf.title" = "人狼ゲーム";
+"game.werewolf.villagers" = "村人";
+"game.werewolf.werewolves" = "人狼";
+"game.werewolf.vote" = "投票";
+"game.werewolf.night" = "夜";
+"game.werewolf.day" = "昼";
+
+"game.sudoku.classic" = "クラシック";
+"game.sudoku.master" = "マスター";
+"game.sudoku.challenge" = "チャレンジ";
+
+"game.2048.classic" = "クラシック";
+"game.2048.challenge" = "チャレンジ";
+
+"game.match3.title" = "Match 3";
+
+"game.pinball.title" = "ピンボール";
+"game.pinball.expert" = "エキスパート";
+
+"game.tankBattle.title" = " танк Battle";
+"game.airplaneBattle.title" = "飛行機Battle";
+"game.snakeBattle.title" = "ヘビBattle";
+"game.tetrisBattle.title" = "テトリスBattle";
+
+"game.mario.title" = "マリオ";
+"game.parkour.title" = "パルクール";
+"game.ski.title" = "スキー";
+"game.ski.gates" = "ゲート";
+
+"game.zuma.title" = " Zuma";
+"game.bubbleShooter.title" = "バブルシューター";
+"game.submarine.title" = "潜水艦";
+"game.starTrek.title" = "スタートレック";
+"game.thunderShooter.title" = "雷撃";
+"game.iceFire.title" = "氷と火";
+"game.fighting.title" = "格斗";
+"game.kungfu.title" = "功夫";
+
+"game.maze.game.title" = "迷路";
+"game.sokoban.title" = "倉庫番";
+"game.klotski.title" = "Klotski";
+"game.popStar.title" = "Pop Star";
+"game.jewel.title" = "ジュエル";
+"game.diamond.title" = "Diamond";
+"game.farm.title" = "農場";
+"game.hotel.title" = "ホテル";
+"game.restaurant.title" = "レストラン";
+"game.city.title" = "街作り";
+"game.connect.title" = "Connect";
+"game.pairMatching.title" = "ペアマッチング";
+"game.catching.title" = "キャッチ";
+"game.blockElimination.title" = "ブロック消除";
+"game.numberPuzzle.title" = "数字パズル";
+"game.breakout.title" = "Breakout";
+"game.shooting.title" = "射撃";
+"game.trippleKingdom.title" = "三國志";
+"game.go.game.title" = "囲碁";

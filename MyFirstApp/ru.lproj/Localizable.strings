@@ -1,0 +1,84 @@
+/*
+  Russian - Localizable.strings
+*/
+
+// App
+"app.name" = "Коллекция мини-игр";
+"app.tagline" = "Классика в одном месте";
+
+// Home
+"home.title" = "Коллекция мини-игр";
+"home.settings" = "Настройки";
+"home.about" = "О приложении";
+
+// Settings
+"settings.title" = "Настройки";
+"settings.sound" = "Звуковые эффекты";
+"settings.vibration" = "Вибрация";
+"settings.reset" = "Сбросить рекорд";
+"settings.reset.confirm" = "Вы уверены, что хотите сбросить рекорд? Это действие нельзя отменить.";
+"settings.reset.message" = "Сбросить рекорд";
+"settings.cancel" = "Отмена";
+"settings.clear" = "Сбросить";
+
+// About
+"about.title" = "О приложении";
+"about.version" = "Версия";
+"about.creator" = "Создатель";
+"about.description" = "Коллекция классических мини-игр, включая головоломки, настольные игры, экшены, стрелялки и многое другое.";
+"about.feedback" = "Отправить отзыв";
+"about.back" = "Назад";
+
+// Language
+"language.title" = "Язык";
+"language.select" = "Выбрать язык";
+
+// Common
+"common.start" = "Начать";
+"common.restart" = "Играть снова";
+"common.back" = "Назад";
+"common.pause" = "Пауза";
+"common.resume" = "Продолжить";
+"common.quit" = "Выход";
+"common.score" = "Счёт";
+"common.level" = "Уровень";
+"common.time" = "Время";
+"common.win" = "Вы победили!";
+"common.lose" = "Игра окончена";
+"common.tie" = "Ничья";
+"common.newGame" = "Новая игра";
+"common.hint" = "Подсказка";
+"common.check" = "Проверить";
+
+// Game specific
+"game.2048.title" = "2048";
+"game.sudoku.title" = "Судоку";
+"game.sudoku.easy" = "Легко";
+"game.sudoku.medium" = "Средне";
+"game.sudoku.hard" = "Сложно";
+"game.snake.title" = "Змейка";
+"game.tetris.title" = "Тетрис";
+"game.minesweeper.title" = "Сапёр";
+"game.chess.title" = "Шахматы";
+"game.chess.black" = "Чёрные";
+"game.chess.white" = "Белые";
+"game.chineseChess.title" = "Китайские шахматы";
+"game.go.title" = "Го";
+"game.gomoku.title" = "Гомоку";
+"game.checkers.title" = "Шашки";
+"game.solitaire.title" = "Пасьянс";
+"game.freecell.title" = "Свободная ячейка";
+"game.memory.title" = "Память";
+"game.puzzle.title" = "Пазл";
+"game.maze.title" = "Лабиринт";
+"game.racing.title" = "Гонки";
+"game.shooter.title" = "Стрелялка";
+"game.towerDefense.title" = "Защита башни";
+"game.plantsVsZombies.title" = "Растения против зомби";
+"game.carrotDefense.title" = "Защита моркови";
+"game.runner.title" = "Бегун";
+"game.fruitNinja.title" = "Fruit Ninja";
+"game.werewolf.title" = "Оборотень";
+"game.werewolf.villagers" = "Деревенские";
+"game.werewolf.werewolves" = "Оборотни";
+"game.werewolf.vote" = "Голосовать";

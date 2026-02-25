@@ -1,0 +1,84 @@
+/*
+  Portuguese - Localizable.strings
+*/
+
+// App
+"app.name" = "Coleção de Mini Jogos";
+"app.tagline" = "Clássicos em um só lugar";
+
+// Home
+"home.title" = "Coleção de Mini Jogos";
+"home.settings" = "Configurações";
+"home.about" = "Sobre";
+
+// Settings
+"settings.title" = "Configurações";
+"settings.sound" = "Efeitos sonoros";
+"settings.vibration" = "Vibração";
+"settings.reset" = "Limpar melhor pontuação";
+"settings.reset.confirm" = "Tem certeza de que deseja limpar sua melhor pontuação? Esta ação não pode ser desfeita.";
+"settings.reset.message" = "Limpar melhor pontuação";
+"settings.cancel" = "Cancelar";
+"settings.clear" = "Limpar";
+
+// About
+"about.title" = "Sobre";
+"about.version" = "Versão";
+"about.creator" = "Criador";
+"about.description" = "Uma coleção de mini jogos clássicos incluindo puzzles, jogos de tabuleiro, ação, tiro e muito mais.";
+"about.feedback" = "Enviar feedback";
+"about.back" = "Voltar";
+
+// Language
+"language.title" = "Idioma";
+"language.select" = "Selecionar idioma";
+
+// Common
+"common.start" = "Começar";
+"common.restart" = "Jogar novamente";
+"common.back" = "Voltar";
+"common.pause" = "Pausar";
+"common.resume" = "Continuar";
+"common.quit" = "Sair";
+"common.score" = "Pontuação";
+"common.level" = "Nível";
+"common.time" = "Tempo";
+"common.win" = "Você venceu!";
+"common.lose" = "Game Over";
+"common.tie" = "Empate";
+"common.newGame" = "Novo jogo";
+"common.hint" = "Dica";
+"common.check" = "Verificar";
+
+// Game specific
+"game.2048.title" = "2048";
+"game.sudoku.title" = "Sudoku";
+"game.sudoku.easy" = "Fácil";
+"game.sudoku.medium" = "Médio";
+"game.sudoku.hard" = "Difícil";
+"game.snake.title" = "Cobrinha";
+"game.tetris.title" = "Tetris";
+"game.minesweeper.title" = "Campo minado";
+"game.chess.title" = "Xadrez";
+"game.chess.black" = "Preto";
+"game.chess.white" = "Branco";
+"game.chineseChess.title" = "Xadrez chinês";
+"game.go.title" = "Go";
+"game.gomoku.title" = "Gomoku";
+"game.checkers.title" = "Damas";
+"game.solitaire.title" = "Paciência";
+"game.freecell.title" = "FreeCell";
+"game.memory.title" = "Memória";
+"game.puzzle.title" = "Quebra-cabeça";
+"game.maze.title" = "Labirinto";
+"game.racing.title" = "Corrida";
+"game.shooter.title" = "Tiro";
+"game.towerDefense.title" = "Defesa de torres";
+"game.plantsVsZombies.title" = "Plantas vs Zumbis";
+"game.carrotDefense.title" = "Defesa de cenoura";
+"game.runner.title" = "Corredor";
+"game.fruitNinja.title" = "Fruit Ninja";
+"game.werewolf.title" = "Lobisomem";
+"game.werewolf.villagers" = "Aldeões";
+"game.werewolf.werewolves" = "Lobos";
+"game.werewolf.vote" = "Votar";

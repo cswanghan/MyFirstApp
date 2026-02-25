@@ -1,0 +1,220 @@
+/*
+  Traditional Chinese - Localizable.strings
+*/
+
+// App
+"app.name" = "小遊戲合集";
+"app.tagline" = "經典遊戲，一站暢玩";
+
+// Home
+"home.title" = "小遊戲合集";
+"home.settings" = "設定";
+"home.about" = "關於";
+
+// Settings
+"settings.title" = "設定";
+"settings.sound" = "音效";
+"settings.vibration" = "震動回饋";
+"settings.reset" = "清除最高分";
+"settings.reset.confirm" = "確定要清除歷史最高分嗎？此操作無法撤銷。";
+"settings.reset.message" = "清除最高分";
+"settings.cancel" = "取消";
+"settings.clear" = "清除";
+
+// About
+"about.title" = "關於";
+"about.version" = "版本";
+"about.creator" = "創作者";
+"about.description" = "彙集多種經典小遊戲的合集，包括休閒益智、棋牌桌遊、動作射擊等多種類型。";
+"about.feedback" = "發送回饋";
+"about.back" = "返回";
+
+// Language
+"language.title" = "語言";
+"language.select" = "選擇語言";
+
+// Common
+"common.start" = "開始遊戲";
+"common.restart" = "再玩一次";
+"common.back" = "返回";
+"common.pause" = "暫停";
+"common.resume" = "繼續";
+"common.quit" = "退出";
+"common.score" = "得分";
+"common.level" = "關卡";
+"common.time" = "時間";
+"common.win" = "你贏了！";
+"common.lose" = "遊戲結束";
+"common.tie" = "平局";
+"common.newGame" = "新遊戲";
+"common.hint" = "提示";
+"common.check" = "檢查";
+
+// Game specific
+"game.2048.title" = "2048";
+"game.2048.win" = "你達到了2048！";
+"game.2048.lose" = "無法移動了！";
+
+"game.sudoku.title" = "數獨";
+"game.sudoku.easy" = "簡單";
+"game.sudoku.medium" = "中等";
+"game.sudoku.hard" = "困難";
+"game.sudoku.errors" = "錯誤";
+"game.sudoku.hints" = "提示";
+"game.sudoku.congratulations" = "恭喜你！";
+
+"game.snake.title" = "貪吃蛇";
+"game.snake.length" = "長度";
+
+"game.tetris.title" = "俄羅斯方塊";
+"game.tetris.lines" = "行數";
+
+"game.minesweeper.title" = "掃雷";
+"game.minesweeper.mine" = "地雷";
+"game.minesweeper.flag" = "旗幟";
+
+"game.chess.title" = "國際象棋";
+"game.chess.black" = "黑方";
+"game.chess.white" = "白方";
+"game.chess.check" = "將軍！";
+"game.chess.checkmate" = "將死！";
+
+"game.chineseChess.title" = "中國象棋";
+"game.chineseChess.red" = "紅方";
+"game.chineseChess.black" = "黑方";
+
+"game.go.title" = "圍棋";
+"game.go.black" = "黑棋";
+"game.go.white" = "白棋";
+"game.go.territory" = "領地";
+
+"game.gomoku.title" = "五子棋";
+"game.gomoku.black" = "黑棋";
+"game.gomoku.white" = "白棋";
+
+"game.checkers.title" = "跳棋";
+
+"game.solitaire.title" = "紙牌接龍";
+
+"game.freecell.title" = "空當接龍";
+
+"game.memory.title" = "記憶遊戲";
+"game.memory.moves" = "步數";
+"game.memory.pairs" = "對數";
+
+"game.puzzle.title" = "拼圖";
+"game.puzzle.slides" = "滑塊";
+
+"game.maze.title" = "迷宮";
+
+"game.racing.title" = "賽車";
+"game.racing.speed" = "速度";
+
+"game.shooter.title" = "射擊遊戲";
+
+"game.towerDefense.title" = "塔防遊戲";
+"game.towerDefense.wave" = "波次";
+"game.towerDefense.gold" = "金幣";
+"game.towerDefense.lives" = "生命";
+"game.towerDefense.selectTower" = "選擇塔";
+
+"game.plantsVsZombies.title" = "植物大戰僵屍";
+"game.plantsVsZombies.sun" = "陽光";
+
+"game.carrotDefense.title" = "保衛蘿蔔";
+"game.carrotDefense.carrot" = "蘿蔔";
+
+"game.runner.title" = "跑酷";
+"game.runner.distance" = "距離";
+"game.runner.jump" = "跳躍";
+
+"game.fruitNinja.title" = "水果忍者";
+"game.fruitNinja.combo" = "連擊";
+
+"game.werewolf.title" = "狼人殺";
+"game.werewolf.villagers" = "好人";
+"game.werewolf.werewolves" = "狼人";
+"game.werewolf.vote" = "投票";
+"game.werewolf.night" = "夜晚";
+"game.werewolf.day" = "白天";
+
+"game.sudoku.classic" = "經典";
+"game.sudoku.master" = "大師";
+"game.sudoku.challenge" = "挑戰";
+
+"game.2048.classic" = "經典";
+"game.2048.challenge" = "挑戰";
+
+"game.match3.title" = "三消";
+
+"game.pinball.title" = "彈球";
+"game.pinball.expert" = "專家";
+
+"game.tankBattle.title" = "坦克大戰";
+
+"game.airplaneBattle.title" = "飛機大戰";
+
+"game.snakeBattle.title" = "貪吃蛇大作戰";
+
+"game.tetrisBattle.title" = "俄羅斯方塊對戰";
+
+"game.mario.title" = "瑪利歐";
+
+"game.parkour.title" = "跑酷";
+
+"game.ski.title" = "滑雪";
+"game.ski.gates" = "門數";
+
+"game.zuma.title" = "祖瑪";
+
+"game.bubbleShooter.title" = "泡泡龍";
+
+"game.submarine.title" = "潛水艇";
+
+"game.starTrek.title" = "星際迷航";
+
+"game.thunderShooter.title" = "雷電射擊";
+
+"game.iceFire.title" = "冰與火";
+
+"game.fighting.title" = "格鬥";
+
+"game.kungfu.title" = "功夫";
+
+"game.maze.game.title" = "迷宮";
+
+"game.sokoban.title" = "推箱子";
+
+"game.klotski.title" = "華容道";
+
+"game.popStar.title" = "消滅星星";
+
+"game.jewel.title" = "寶石";
+
+"game.diamond.title" = "鑽石";
+
+"game.farm.title" = "農場";
+
+"game.hotel.title" = "飯店";
+
+"game.restaurant.title" = "餐廳";
+
+"game.city.title" = "城市建造";
+
+"game.connect.title" = "連線";
+
+"game.pairMatching.title" = "配對";
+
+"game.catching.title" = "捕捉";
+
+"game.blockElimination.title" = "方塊消除";
+
+"game.numberPuzzle.title" = "數字拼圖";
+
+"game.breakout.title" = "Breakout";
+
+"game.shooting.title" = "射擊";
+
+"game.trippleKingdom.title" = "三國殺";
+
+"game.go.game.title" = "圍棋";

@@ -1,0 +1,118 @@
+/*
+  Korean - Localizable.strings
+*/
+
+// App
+"app.name" = "미니 게임 모음";
+"app.tagline" = "대표적인 게임이 한자리에";
+
+// Home
+"home.title" = "미니 게임 모음";
+"home.settings" = "설정";
+"home.about" = "정보";
+
+// Settings
+"settings.title" = "설정";
+"settings.sound" = "효과음";
+"settings.vibration" = "진동";
+"settings.reset" = "최고 점수 지우기";
+"settings.reset.confirm" = "최고 점수를 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.";
+"settings.reset.message" = "최고 점수 지우기";
+"settings.cancel" = "취소";
+"settings.clear" = "지우기";
+
+// About
+"about.title" = "정보";
+"about.version" = "버전";
+"about.creator" = "제작자";
+"about.description" = "퍼즐, 보드게임, 액션, 슈팅 등 다양한 고전 미니게임 모음.";
+"about.feedback" = "피드백 보내기";
+"about.back" = "뒤로";
+
+// Language
+"language.title" = "언어";
+"language.select" = "언어 선택";
+
+// Common
+"common.start" = "게임 시작";
+"common.restart" = "다시 하기";
+"common.back" = "뒤로";
+"common.pause" = "일시정지";
+"common.resume" = "계속";
+"common.quit" = "종료";
+"common.score" = "점수";
+"common.level" = "레벨";
+"common.time" = "시간";
+"common.win" = "승리!";
+"common.lose" = "게임 오버";
+"common.tie" = "무승부";
+"common.newGame" = "새 게임";
+"common.hint" = "힌트";
+"common.check" = "확인";
+
+// Game specific
+"game.2048.title" = "2048";
+"game.sudoku.title" = "스도쿠";
+"game.sudoku.easy" = "쉬움";
+"game.sudoku.medium" = "보통";
+"game.sudoku.hard" = "어려움";
+"game.snake.title" = "스네이크";
+"game.tetris.title" = "테트리스";
+"game.minesweeper.title" = "지뢰 찾기";
+"game.chess.title" = "체스";
+"game.chess.black" = "검정";
+"game.chess.white" = "하양";
+"game.chineseChess.title" = "중국 장기";
+"game.go.title" = "바둑";
+"game.gomoku.title" = "오목";
+"game.checkers.title" = "체커";
+"game.solitaire.title" = "솔리테어";
+"game.freecell.title" = "프리셀";
+"game.memory.title" = "메모리 게임";
+"game.puzzle.title" = "퍼즐";
+"game.maze.title" = "미로";
+"game.racing.title" = "레이싱";
+"game.shooter.title" = "슈팅";
+"game.towerDefense.title" = "타워 디펜스";
+"game.towerDefense.wave" = "웨이브";
+"game.towerDefense.gold" = "골드";
+"game.towerDefense.lives" = "생명";
+"game.plantsVsZombies.title" = "식물_vs_좀비";
+"game.carrotDefense.title" = "당근 방어";
+"game.runner.title" = "러너";
+"game.fruitNinja.title" = "과일 닌자";
+"game.werewolf.title" = "늑대인게임";
+"game.werewolf.villagers" = "마을 사람";
+"game.werewolf.werewolves" = "늑대";
+"game.werewolf.vote" = "투표";
+"game.sudoku.classic" = "클래식";
+"game.sudoku.master" = "마스터";
+"game.sudoku.challenge" = "챌린지";
+"game.2048.classic" = "클래식";
+"game.2048.challenge" = "챌린지";
+"game.match3.title" = "매치 3";
+"game.pinball.title" = "핀볼";
+"game.tankBattle.title" = "탱크 배틀";
+"game.airplaneBattle.title" = "전투기";
+"game.snakeBattle.title" = "스네이크 배틀";
+"game.tetrisBattle.title" = "테트리스 배틀";
+"game.mario.title" = "마리오";
+"game.parkour.title" = "파쿠르";
+"game.ski.title" = "스키";
+"game.zuma.title" = "주마";
+"game.bubbleShooter.title" = "버블슈터";
+"game.submarine.title" = "잠수함";
+"game.starTrek.title" = "스타트렉";
+"game.thunderShooter.title" = "번개 슈팅";
+"game.iceFire.title" = "불과 얼음";
+"game.fighting.title" = "파이팅";
+"game.kungfu.title" = "쿵후";
+"game.sokoban.title" = "仓库番";
+"game.klotski.title" = "华容道";
+"game.popStar.title" = "팝스타";
+"game.jewel.title" = "쥬얼";
+"game.diamond.title" = "다이아몬드";
+"game.farm.title" = "농장";
+"game.hotel.title" = "호텔";
+"game.restaurant.title" = "식당";
+"game.city.title" = "도시 건설";
